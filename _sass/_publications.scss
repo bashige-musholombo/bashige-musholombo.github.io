@@ -329,12 +329,13 @@
       }
     }
 
+    /* Journal and year in the same (main text) color */
     .periodical {
-      color: var(--global-text-color-light);
+      color: var(--global-text-color);
       font-size: 1.35rem; // same size as the paper title
 
       em {
-        color: var(--global-text-color);
+        color: inherit;
       }
     }
 
