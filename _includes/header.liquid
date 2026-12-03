@@ -103,14 +103,18 @@
                 type="button"
                 role="switch"
                 aria-checked="false"
-                aria-label="Dark mode"
-                title="Switch between light and dark mode"
+                aria-label="Switch between light and dark theme"
+                title="Switch theme"
               >
-                <span class="theme-switch-track" aria-hidden="true">
-                  <i class="fa-solid fa-sun theme-switch-icon theme-switch-sun"></i>
-                  <i class="fa-solid fa-moon theme-switch-icon theme-switch-moon"></i>
-                  <span class="theme-switch-thumb"></span>
-                </span>
+                <svg viewBox="0 0 20 20" aria-hidden="true" width="16" height="16">
+                  <path
+                    d="M16.5 12.4A7 7 0 0 1 7.6 3.5a7 7 0 1 0 8.9 8.9Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
               </button>
             </li>
           {% endif %}

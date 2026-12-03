@@ -76,19 +76,20 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --global-bg-color: #{v.$grey-color-dark};
-  --global-code-bg-color: #{v.$code-bg-color-dark};
-  --global-text-color: #{v.$grey-color-light};
-  --global-text-color-light: #{v.$grey-color};
-  --global-theme-color: #{v.$red-color-dark};
-  --global-hover-color: #{v.$red-color-dark};
-  --global-hover-text-color: #{v.$white-color};
-  --global-footer-bg-color: #{v.$grey-color-light};
-  --global-footer-text-color: #{v.$grey-color-dark};
-  --global-footer-link-color: #{v.$black-color};
-  --global-distill-app-color: #{v.$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{v.$grey-900};
+  /* Warm near-black, blue accent (overridden in assets/css/main.scss) */
+  --global-bg-color: #131216;
+  --global-code-bg-color: #1a181e;
+  --global-text-color: #edebe6;
+  --global-text-color-light: #9d99a5;
+  --global-theme-color: #4fb3bf;
+  --global-hover-color: #4fb3bf;
+  --global-hover-text-color: #131216;
+  --global-footer-bg-color: #131216;
+  --global-footer-text-color: #9d99a5;
+  --global-footer-link-color: #edebe6;
+  --global-distill-app-color: #c9c5cd;
+  --global-divider-color: #2d2a33;
+  --global-card-bg-color: #1a181e;
   --global-back-to-top-bg-color: rgba(
     #{color.channel(v.$white-color, "red", v.$space: rgb)},
     #{color.channel(v.$white-color, "green", v.$space: rgb)},

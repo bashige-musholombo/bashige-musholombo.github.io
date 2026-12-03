@@ -52,18 +52,17 @@
   --global-card-bg-color: #ffffff;
 }
 
-/* Dark Mode */
+/* Dark Mode: warm near-black (as on perezdiego.org), with the blue accent of the light mode */
 html[data-theme="dark"] {
-  --global-theme-color: #4fb3bf; /* teal, the dark-mode version of the light-mode color */
+  --global-theme-color: #4fb3bf;
   --global-hover-color: #4fb3bf;
   --global-highlight-color: #4fb3bf;
-  --global-hover-text-color: #2a2826; /* dark text on teal buttons when hovered */
+  --global-hover-text-color: #131216; /* dark text on the blue when hovered */
 
-  /* Warm charcoal background instead of near-black */
-  --global-bg-color: #2a2826;
-  --global-text-color: #ece8e3;
-  --global-text-color-light: #9a948d;
-  --global-divider-color: #45413d;
-  --global-card-bg-color: #33302d;
-  --global-code-bg-color: #33302d;
+  --global-bg-color: #131216;
+  --global-text-color: #edebe6;
+  --global-text-color-light: #9d99a5;
+  --global-divider-color: #2d2a33;
+  --global-card-bg-color: #1a181e;
+  --global-code-bg-color: #1a181e;
 }
