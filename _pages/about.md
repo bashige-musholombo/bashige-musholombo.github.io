@@ -36,13 +36,13 @@ latest_posts:
   
   /* 3. Name heading */
   .home-name {
-    font-size: 2.3rem;
-    font-weight: 700;
+    font-size: 1.9rem;
+    font-weight: 600;
     letter-spacing: -0.03em;
     margin: 0 0 2rem;
   }
   .home-name strong {
-    font-weight: 700;
+    font-weight: 600;
   }
 
   /* 4. Profile picture */
@@ -88,7 +88,7 @@ latest_posts:
   }
 
   @media (max-width: 576px) {
-    .home-name { font-size: 1.9rem; }
+    .home-name { font-size: 1.6rem; }
   }
 </style>
 
