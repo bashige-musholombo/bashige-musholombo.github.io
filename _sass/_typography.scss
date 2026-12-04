@@ -21,13 +21,17 @@ strong {
   color: var(--global-text-color);
 }
 
-/* Sans-serif for headings and interface elements, serif for reading text */
+/* Headlines in Cormorant Garamond (same as the name on the home page);
+   sans-serif for interface elements, serif for reading text */
 h1,
 h2,
 h3,
 h4,
 h5,
-h6,
+h6 {
+  font-family: v.$headline-font-family;
+}
+
 .navbar,
 .btn,
 .post-description,
@@ -42,13 +46,13 @@ h4,
 h5,
 h6 {
   color: var(--global-text-color);
-  font-weight: 600;
-  letter-spacing: -0.015em;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   line-height: 1.25;
 }
 
 h3 {
-  font-size: 1.3rem;
+  font-size: 1.6rem; // Cormorant Garamond runs small
   margin-top: 2.25rem;
   margin-bottom: 0.75rem;
 }
@@ -61,6 +65,14 @@ h3 {
     font-weight: 700;
     letter-spacing: -0.025em;
     color: var(--global-text-color-light); // page name (Research, Teaching, Links) in grey
+  }
+
+  /* Page name (Research, Teaching, Links): same font as the name on the home page */
+  .post-title.page-title {
+    font-family: v.$headline-font-family;
+    font-size: 2.9rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
   }
 
   .post-description {
