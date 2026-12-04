@@ -4,6 +4,11 @@
 
 @use "variables" as v;
 
+/* Overall text size: 90% of the browser default (everything in rem scales with it) */
+html {
+  font-size: 90%;
+}
+
 body {
   color: var(--global-text-color);
   font-family: v.$font-family-base;
