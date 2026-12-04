@@ -34,15 +34,16 @@ latest_posts:
     padding-right: 10px; 
   }
   
-  /* 3. Name heading */
+  /* 3. Name heading: Cormorant Garamond, a classic serif */
   .home-name {
-    font-size: 1.9rem;
-    font-weight: 600;
-    letter-spacing: -0.03em;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 2.9rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
     margin: 0 0 2rem;
   }
   .home-name strong {
-    font-weight: 600;
+    font-weight: inherit;
   }
 
   /* 4. Profile picture */
@@ -88,7 +89,7 @@ latest_posts:
   }
 
   @media (max-width: 576px) {
-    .home-name { font-size: 1.6rem; }
+    .home-name { font-size: 2.3rem; }
   }
 </style>
 
