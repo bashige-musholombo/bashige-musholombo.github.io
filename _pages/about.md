@@ -68,6 +68,33 @@ latest_posts:
     }
   }
 
+  /* Wide screens: the text column is exactly as wide as the last sentence
+     (".home-last"), so that sentence fits on one line; the photo sits right
+     next to the text and the whole block is centered on the page. */
+  @media (min-width: 992px) {
+    .post article {
+      width: max-content;
+      max-width: 100%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .post article > .profile {
+      width: 250px;
+    }
+    .post article .clearfix > p,
+    .post article .clearfix > .home-name {
+      margin-right: calc(250px + 1.75rem);
+    }
+    /* Everything except the last sentence takes the width it is given,
+       instead of setting it */
+    .post article .clearfix > * {
+      contain: inline-size;
+    }
+    .post article .clearfix > .home-last {
+      contain: none;
+    }
+  }
+
   /* 6. Contact info, with a separator line above */
   .contact-wrapper {
     clear: both;           /* Forces it below the profile picture */
@@ -100,6 +127,7 @@ Welcome to my website! I am currently a PhD candidate in Economics at [KU Leuven
 My fields of interest are Macroeconomics, International Macroeconomics and Political Economy.
 
 My research is funded by a fundamental research grant from the [Research Foundation - Flanders](https://www.fwo.be/en/).
+{: .home-last}
 
 <div class="contact-wrapper">
   <strong>CONTACT INFORMATION</strong>
