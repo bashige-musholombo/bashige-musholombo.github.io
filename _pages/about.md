@@ -48,7 +48,7 @@ latest_posts:
 
   /* 4. Profile picture */
   .profile img {
-    border-radius: 14px !important;
+    border-radius: 0 !important; /* sharp corners */
   }
 
   /* 5. Two columns: text on the left, picture on the right.
