@@ -67,7 +67,20 @@ layout: default
     <!-- Social -->
     {% if page.social %}
       <div class="social">
-        <div class="contact-icons">{% social_links %}</div>
+        <div class="contact-icons">
+          {% comment %}
+            CV button: clickable when assets/pdf/CV_Bashige.pdf exists,
+            otherwise a greyed-out icon with a "Coming soon" tooltip.
+          {% endcomment %}
+          {% assign cv_path = '/assets/pdf/CV_Bashige.pdf' %}
+          {% assign cv_file = site.static_files | where: 'path', cv_path | first %}
+          {% if cv_file %}
+            <a href="{{ cv_path | relative_url }}" title="CV"><i class="ai ai-cv"></i></a>
+          {% else %}
+            <span class="cv-soon" title="Coming soon"><i class="ai ai-cv"></i></span>
+          {% endif %}
+          {% social_links %}
+        </div>
 
         <div class="contact-note">{{ site.contact_note }}</div>
       </div>

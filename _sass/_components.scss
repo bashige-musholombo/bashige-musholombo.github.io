@@ -210,6 +210,24 @@ ul.task-list input[type="checkbox"] {
         }
       }
     }
+
+    /* The CV glyph is drawn smaller than the envelope: enlarge it so both
+       icons have the same height */
+    .ai-cv {
+      font-size: 1.32em;
+      vertical-align: -0.08em;
+    }
+
+    /* CV not uploaded yet: same color as the other icons, not clickable,
+       "Coming soon" on hover */
+    .cv-soon {
+      cursor: default;
+      user-select: none;
+
+      i::before {
+        color: var(--global-text-color);
+      }
+    }
   }
 
   .contact-note {

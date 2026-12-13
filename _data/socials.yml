@@ -3,7 +3,8 @@
 # -----------------------------------------------------------------------------
 
 # 1. Your CV
-cv_pdf: /assets/pdf/CV_Bashige.pdf
+# CV: shown by _layouts/about.liquid (greyed out "Coming soon" until
+# assets/pdf/CV_Bashige.pdf exists, then clickable)
 
 # 2. Your Email
 email: paterne.bashige@kuleuven.be

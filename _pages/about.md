@@ -13,8 +13,6 @@ social:
   icons:
     - type: email
       url: mailto:paterne.bashige@kuleuven.be
-    - type: file
-      url: /assets/pdf/CV_Bashige.pdf
 
 selected_papers: false
 announcements:
